@@ -135,3 +135,5 @@ Test Access:
 
 Finally, you can test access to your web server by opening a web browser and entering the server's IP address or domain name in the address bar. The web server should respond to HTTP requests on port 80.
 Please note that configuring a web server may involve additional settings related to virtual hosts, security, and other features depending on your requirements. Always refer to the documentation specific to the web server software you're using for detailed configuration instructions.
+
+https://www.youtube.com/watch?v=ZgJQG475oME&t=1780s @ 11.00 heard about port forwarding or creating tunnel research
